@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productencrypt",
+        "uuid": 657732,
+        "checksum": "xrmv3e"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
